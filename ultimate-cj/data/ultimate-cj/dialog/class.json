@@ -1,0 +1,49 @@
+{
+	"title": "Class",
+	"type": "multi_action",
+	"columns": 2,
+	"actions": [
+		{
+			"label": "Brawler",
+			"action": {
+				"type": "run_command",
+				"command": "/trigger ctrigger set 1"
+			}
+		},
+		{
+			"label": "Archer",
+			"action": {
+				"type": "run_command",
+				"command": "/trigger ctrigger set 2"
+			}
+		},
+		{
+			"label": "Ninja",
+			"action": {
+				"type": "run_command",
+				"command": "/trigger ctrigger set 3"
+			}
+		},
+		{
+			"label": "Cavalier",
+			"action": {
+				"type": "run_command",
+				"command": "/trigger ctrigger set 4"
+			}
+		},
+		{
+			"label": "Jumper",
+			"action": {
+				"type": "run_command",
+				"command": "/trigger ctrigger set 5"
+			}
+		},
+		{
+			"label": "Cursed",
+			"action": {
+				"type": "run_command",
+				"command": "/trigger ctrigger set 6"
+			}
+		}
+	]
+}
